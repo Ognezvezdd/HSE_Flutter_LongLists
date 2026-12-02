@@ -1,0 +1,4 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Local HTTP API for development and performance profiling. -->
+    <application android:usesCleartextTraffic="true" />
+</manifest>
